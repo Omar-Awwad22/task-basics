@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\..\\..\\..\\..\\task basics.slnx",
+    "projects": [
+      "task basics\\task basics.csproj"
+    ]
+  }
+}
